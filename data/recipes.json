@@ -1098,5 +1098,121 @@
       "Plate: slice pork into 6-8 pieces. Divide salad between bowls, top with pork, drizzle with sour cream with lemon and dill. Garnish with pita croutons and remaining feta.",
       "Homemade sour cream with lemon and dill (Chef's addition, replaces the kit packet; about 2 oz for 2 servings, double for 4): stir 1/4 cup sour cream, 1 tsp lemon juice, 1/4 tsp lemon zest, 1 tsp chopped fresh dill (or 1/2 tsp dried), a small pinch of garlic powder, salt and pepper. Thin with water 1 tsp at a time until drizzly. Rest 10 minutes in the fridge so the dill blooms."
     ]
+  },
+  {
+    "id": 12,
+    "title": "Teriyaki tofu bulgur bowls",
+    "source": "Green Chef recipe card (#30)",
+    "servings": 2,
+    "cuisine": "Asian",
+    "protein": "tofu",
+    "total_minutes": 25,
+    "tags": [
+      "weeknight",
+      "vegan",
+      "bowl",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "bulgur wheat",
+        "amount": 0.5,
+        "unit": "cup",
+        "prep": null
+      },
+      {
+        "name": "tofu",
+        "amount": 8,
+        "unit": "oz",
+        "prep": "drained, cut into 1/2-inch cubes"
+      },
+      {
+        "name": "umami stock concentrate",
+        "amount": 1,
+        "unit": "whole",
+        "prep": null
+      },
+      {
+        "name": "broccoli",
+        "amount": 6,
+        "unit": "oz",
+        "prep": "sliced lengthwise about 1/2 inch thick"
+      },
+      {
+        "name": "scallions",
+        "amount": 4,
+        "unit": "whole",
+        "prep": "cut into 1-inch pieces"
+      },
+      {
+        "name": "garlic",
+        "amount": 0.25,
+        "unit": "oz",
+        "prep": "minced"
+      },
+      {
+        "name": "edamame",
+        "amount": 2.75,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "cornstarch",
+        "amount": 1,
+        "unit": "tbsp",
+        "prep": null
+      },
+      {
+        "name": "gluten-free teriyaki sauce",
+        "amount": 2.5,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "vegan sriracha-ginger mayo",
+        "amount": 1.75,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "black and white sesame seeds",
+        "amount": 1,
+        "unit": "tsp",
+        "prep": null
+      },
+      {
+        "name": "water",
+        "amount": 1,
+        "unit": "cup",
+        "prep": "for bulgur"
+      },
+      {
+        "name": "cooking oil",
+        "amount": null,
+        "unit": "large drizzles",
+        "prep": "2 drizzles"
+      },
+      {
+        "name": "salt",
+        "amount": null,
+        "unit": "to taste",
+        "prep": null
+      },
+      {
+        "name": "pepper",
+        "amount": null,
+        "unit": "to taste",
+        "prep": null
+      }
+    ],
+    "steps": [
+      "Cook bulgur: bring bulgur, 1 cup water (2 cups for 4) and a pinch of salt to a boil in a small pot. Stir, reduce heat to medium-low and cover. Simmer until water is absorbed and bulgur is tender, 12-15 minutes. Remove from heat, let rest covered 3 minutes, then fluff with a fork.",
+      "Prep and marinate tofu: drain tofu and cut lengthwise into two slabs (four for 4). Lay flat and cut into 1/2-inch cubes. Press out excess water with paper towels. Toss tofu with umami stock concentrate in a medium bowl, season with salt and pepper, and marinate at least 5 minutes, stirring occasionally.",
+      "Prep: cut broccoli lengthwise into slices about 1/2 inch thick. Trim and slice scallions into 1-inch pieces. Mince garlic.",
+      "Cook veggies: heat a large drizzle of cooking oil in a large sauté pan over medium heat. Add broccoli and cook 2-3 minutes until lightly browned. Add scallions, edamame and garlic and cook 4-5 minutes, stirring occasionally, until tender. Season with salt and pepper.",
+      "Coat tofu: add cornstarch to the bowl with tofu and gently toss to coat.",
+      "Cook tofu: heat a large drizzle of cooking oil in a medium nonstick pan (large for 4) over medium heat. Add tofu and cook 3-5 minutes, stirring occasionally, until golden brown. Remove from heat, add teriyaki sauce and stir to combine.",
+      "Plate: divide bulgur between bowls. Top with teriyaki tofu and stir-fried veggies in separate sections. Drizzle with sriracha-ginger mayo and garnish with sesame seeds."
+    ]
   }
 ]

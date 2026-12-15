@@ -1214,5 +1214,133 @@
       "Cook tofu: heat a large drizzle of cooking oil in a medium nonstick pan (large for 4) over medium heat. Add tofu and cook 3-5 minutes, stirring occasionally, until golden brown. Remove from heat, add teriyaki sauce and stir to combine.",
       "Plate: divide bulgur between bowls. Top with teriyaki tofu and stir-fried veggies in separate sections. Drizzle with sriracha-ginger mayo and garnish with sesame seeds."
     ]
+  },
+  {
+    "id": 13,
+    "title": "Cornflake hot honey chicken tenders",
+    "source": "Zach Choi ASMR video (amounts by Chef; video gave none)",
+    "servings": 2,
+    "cuisine": "American",
+    "protein": "chicken",
+    "total_minutes": 60,
+    "tags": [
+      "fried",
+      "baked",
+      "crowd-friendly",
+      "game day"
+    ],
+    "ingredients": [
+      {
+        "name": "chicken tenders",
+        "amount": 1,
+        "unit": "lb",
+        "prep": null
+      },
+      {
+        "name": "buttermilk",
+        "amount": 0.5,
+        "unit": "cup",
+        "prep": "marinade"
+      },
+      {
+        "name": "hot sauce",
+        "amount": 1,
+        "unit": "tbsp",
+        "prep": "marinade, e.g. Frank's"
+      },
+      {
+        "name": "salt",
+        "amount": 1,
+        "unit": "tsp",
+        "prep": "marinade"
+      },
+      {
+        "name": "black pepper",
+        "amount": 0.5,
+        "unit": "tsp",
+        "prep": "marinade"
+      },
+      {
+        "name": "garlic powder",
+        "amount": 0.5,
+        "unit": "tsp",
+        "prep": "marinade"
+      },
+      {
+        "name": "paprika",
+        "amount": 0.5,
+        "unit": "tsp",
+        "prep": "marinade"
+      },
+      {
+        "name": "cayenne",
+        "amount": 0.25,
+        "unit": "tsp",
+        "prep": "marinade"
+      },
+      {
+        "name": "flour",
+        "amount": 0.5,
+        "unit": "cup",
+        "prep": "plus a pinch of salt, for dredging"
+      },
+      {
+        "name": "cornflakes",
+        "amount": 3,
+        "unit": "cups",
+        "prep": "coarsely crushed"
+      },
+      {
+        "name": "cooking oil",
+        "amount": null,
+        "unit": "for frying",
+        "prep": "about 2 inches deep (fry option) or spray (bake option)"
+      },
+      {
+        "name": "butter",
+        "amount": 2,
+        "unit": "tbsp",
+        "prep": "glaze"
+      },
+      {
+        "name": "garlic",
+        "amount": 2,
+        "unit": "cloves",
+        "prep": "minced, glaze"
+      },
+      {
+        "name": "honey",
+        "amount": 0.33,
+        "unit": "cup",
+        "prep": "glaze"
+      },
+      {
+        "name": "hot sauce",
+        "amount": 1,
+        "unit": "tbsp",
+        "prep": "glaze"
+      },
+      {
+        "name": "red pepper flakes",
+        "amount": 0.5,
+        "unit": "tsp",
+        "prep": "glaze, up to 1 tsp"
+      },
+      {
+        "name": "ranch",
+        "amount": null,
+        "unit": "for serving",
+        "prep": null
+      }
+    ],
+    "steps": [
+      "Marinate: toss tenders with buttermilk, 1 tbsp hot sauce, salt, pepper, garlic powder, paprika and cayenne. Marinate at least 30 minutes, or overnight in the fridge.",
+      "Crush cornflakes in a bag with a mallet or rolling pin into coarse pieces, not dust.",
+      "Bread: lift each tender from the marinade, dredge in salted flour, then press firmly into the cornflakes.",
+      "Fry option: heat about 2 inches of oil in a heavy pot to 350°F. Fry 3-4 tenders at a time for 4-6 minutes until deep golden and 165°F inside. Drain on a rack.",
+      "Bake option: heat oven to 425°F. Set tenders on a rack over a sheet pan, spray lightly with oil, and bake 18-22 minutes, flipping once, until golden and 165°F inside.",
+      "Glaze: melt butter in a skillet over medium-low, add garlic and cook 30 seconds. Stir in honey, 1 tbsp hot sauce and red pepper flakes. Bubble 1-2 minutes until slightly thickened.",
+      "Toss tenders in the glaze right before serving so the crust stays crunchy. Serve with ranch."
+    ]
   }
 ]

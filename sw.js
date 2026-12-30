@@ -1,7 +1,7 @@
 /*
   Cabo Cooks offline copy.
 
-  The browser keeps the files listed below in a cache named cabo-cooks-v3.
+  The browser keeps the files listed below in a cache named cabo-cooks-v4.
   A newer copy of this file should use a new name. On activate, any cache
   that is not the current name is deleted, so an old copy does not linger.
 
@@ -22,7 +22,7 @@
   folder /recipe-app/.
 */
 
-var CACHE = "cabo-cooks-v3";
+var CACHE = "cabo-cooks-v4";
 
 var SHELL = [
   "./",

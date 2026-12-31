@@ -1342,5 +1342,113 @@
       "Glaze: melt butter in a skillet over medium-low, add garlic and cook 30 seconds. Stir in honey, 1 tbsp hot sauce and red pepper flakes. Bubble 1-2 minutes until slightly thickened.",
       "Toss tenders in the glaze right before serving so the crust stays crunchy. Serve with ranch."
     ]
+  },
+  {
+    "id": 14,
+    "title": "Turkey couscous bowls with lemon ricotta",
+    "source": "Green Chef recipe card (#10)",
+    "servings": 2,
+    "cuisine": "Italian-American",
+    "protein": "ground turkey",
+    "total_minutes": 25,
+    "tags": [
+      "weeknight",
+      "bowl",
+      "sheet pan"
+    ],
+    "ingredients": [
+      {
+        "name": "pearl couscous",
+        "amount": 0.5,
+        "unit": "cup",
+        "prep": "toasted"
+      },
+      {
+        "name": "broccoli",
+        "amount": 6,
+        "unit": "oz",
+        "prep": "bite-size pieces"
+      },
+      {
+        "name": "lemon",
+        "amount": 1,
+        "unit": "whole",
+        "prep": "zested, quartered"
+      },
+      {
+        "name": "tuscan heat spice",
+        "amount": 1,
+        "unit": "tbsp",
+        "prep": "half for broccoli, half for turkey"
+      },
+      {
+        "name": "ground turkey",
+        "amount": 10,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "peas",
+        "amount": 2.5,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "chicken stock concentrate",
+        "amount": 2,
+        "unit": "whole",
+        "prep": null
+      },
+      {
+        "name": "ricotta cheese",
+        "amount": 4,
+        "unit": "oz",
+        "prep": null
+      },
+      {
+        "name": "parmesan cheese",
+        "amount": 0.75,
+        "unit": "oz",
+        "prep": "half in couscous, half to garnish"
+      },
+      {
+        "name": "water",
+        "amount": 1.5,
+        "unit": "cups",
+        "prep": "1 1/4 cups for couscous, 1/4 cup to finish"
+      },
+      {
+        "name": "salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "prep": "for couscous water, plus to taste"
+      },
+      {
+        "name": "olive oil",
+        "amount": null,
+        "unit": "drizzle",
+        "prep": "for couscous"
+      },
+      {
+        "name": "cooking oil",
+        "amount": null,
+        "unit": "drizzle",
+        "prep": null
+      },
+      {
+        "name": "pepper",
+        "amount": null,
+        "unit": "to taste",
+        "prep": null
+      }
+    ],
+    "steps": [
+      "Start couscous: preheat oven to 425°F. Bring 1 1/4 cups water and 1/4 tsp salt to a boil in a small pot (2 1/2 cups water and 1/2 tsp salt for 4). Stir in couscous, reduce heat to medium-low, and simmer 11-14 minutes until al dente and water is absorbed. Remove from heat, drizzle lightly with olive oil and stir. You'll finish it in step 5.",
+      "Prep: cut broccoli into bite-size pieces. Zest lemon over a small bowl, then quarter lemon.",
+      "Roast broccoli: place broccoli on a lightly oiled, foil-lined baking sheet. Drizzle with cooking oil and season with half the Tuscan heat spice, salt and pepper. Spread in a single layer and roast 14-16 minutes until fork-tender, stirring halfway.",
+      "Cook turkey: heat a drizzle of cooking oil in a large sauté pan over medium-high. Add ground turkey and season with the remaining Tuscan heat spice, salt and pepper. Cook 4-5 minutes, breaking it up, until fully cooked (165°F internal).",
+      "Finish couscous: transfer couscous to the pan with the turkey. Add peas, chicken stock concentrates, ricotta, half the Parmesan, half the lemon zest, 1/4 cup water (1/2 cup for 4) and juice from 2 lemon wedges (4 for 4). Cook 2-3 minutes, stirring often, until cheese is melted. Season with salt and pepper.",
+      "Plate: divide turkey couscous between bowls and top with roasted broccoli. Garnish with remaining Parmesan and lemon zest. Serve with remaining lemon wedges."
+    ]
   }
 ]
